@@ -13,7 +13,7 @@ Pick the zip that matches your device:
 | **Yeno's Orbit** v1.11.1 | Phone | Full version |
 | **Yeno's Orbit Tablet Official** v1.11.1 | Tablet | Full version, tablet layout |
 | **Yeno's Orbit Lite** v1.7.0 | Phone | Lighter, for weaker devices |
-| **Yeno's Orbit Tablet Lite** v1.6.0 | Tablet (3:2) | Lighter tablet layout |
+| **Yeno's Orbit Tablet Lite** v1.6.0 | Tablet | Lighter tablet layout |
 
 ## ✨ Features
 
