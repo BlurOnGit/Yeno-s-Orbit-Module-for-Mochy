@@ -36,7 +36,7 @@ Pick the zip that matches your device:
 
 ## 🕘 Older versions
 
-Older versions are posted in the **Mochy Discord forums**: [link here]
+Older versions are posted in the **Mochy Discord forums**: https://discord.com/channels/916351383341522994/1573682060886020196
 
 ## 🐞 Known issues
 
