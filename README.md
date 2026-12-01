@@ -38,10 +38,6 @@ Pick the zip that matches your device:
 
 Older versions are posted in the **Mochy Discord forums**: https://discord.com/channels/916351383341522994/1573682060886020196
 
-## 🐞 Known issues
-
-- Tapping the bitrate badge to open Stream info needs support from Mochy.
-- Closing the Lyrics page can drop you to the mini player. This comes from the app's own page, not the module.
 
 ## 💬 Feedback
 
